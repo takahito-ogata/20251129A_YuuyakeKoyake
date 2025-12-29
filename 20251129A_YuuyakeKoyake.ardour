@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Session version="7003" name="20251129A_YuuyakeKoyake" sample-rate="48000" session-range-is-free="0" id-counter="11278" rg-counter="109" name-counter="1" event-counter="0" vca-counter="1">
+<Session version="7003" name="20251129A_YuuyakeKoyake" sample-rate="48000" session-range-is-free="0" id-counter="15267" rg-counter="164" name-counter="1" event-counter="0" vca-counter="1">
   <ProgramVersion created-with="Ardour 8.12" modified-with="Ardour 8.12"/>
   <MIDIPorts>
     <Port name="Cue Control in" type="midi" direction="Input"/>
@@ -36,7 +36,7 @@
     <Option name="midi-search-path" value=""/>
     <Option name="track-name-number" value="0"/>
     <Option name="track-name-take" value="1"/>
-    <Option name="take-name" value="Take14"/>
+    <Option name="take-name" value="Take20"/>
     <Option name="jack-time-master" value="1"/>
     <Option name="use-video-sync" value="0"/>
     <Option name="video-pullup" value="0"/>
@@ -74,16 +74,16 @@
   <Sources>
     <Source name="08 - 夕焼け小焼け%L.wav" take-id="" type="audio" flags="" id="401" natural-position="a0" channel="0" origin="" gain="1"/>
     <Source name="08 - 夕焼け小焼け%R.wav" take-id="" type="audio" flags="" id="403" natural-position="a0" channel="0" origin="" gain="1"/>
-    <Source name="Take12_Audio01-1.wav" take-id="2025-12-14 08.59.49" type="audio" flags="" id="3106" timestamp="1765670389" natural-position="a776953800" captured-for="Audio01" channel="0" origin="" gain="1"/>
-    <Source name="Take13_Audio02-1.wav" take-id="2025-12-14 09.03.13" type="audio" flags="" id="3336" timestamp="1765670593" natural-position="a776953800" captured-for="Audio02" channel="0" origin="" gain="1"/>
+    <Source name="Take17_Audio02-1.wav" take-id="2025-12-29 11.46.42" type="audio" flags="" id="12225" timestamp="1766976402" natural-position="a776953800" captured-for="Audio02" channel="0" origin="" gain="1"/>
+    <Source name="Take19_Audio01-1.wav" take-id="2025-12-29 13.10.13" type="audio" flags="" id="12393" timestamp="1766981413" natural-position="a776953800" captured-for="Audio01" channel="0" origin="" gain="1"/>
   </Sources>
   <TriggerBindings/>
   <Regions>
-    <Region name="08 - 夕焼け小焼け" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="1" import="0" external="1" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a0" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="405" type="audio" first-edit="nothing" source-0="401" source-1="403" master-source-0="401" master-source-1="403" channels="2"/>
-    <Region name="Take12_Audio01-1" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a83335217280@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3247" type="audio" first-edit="nothing" source-0="3106" master-source-0="3106" channels="1"/>
-    <Region name="Take12_Audio01-1.4" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a83231552880" length="a103664400@a776953800" sync-position="a83231552880" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="3" tags="" contents="0" rgroup="1136" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3294" type="audio" first-edit="nothing" source-0="3106" master-source-0="3106" channels="1"/>
-    <Region name="Take13_Audio02-1" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a55589896320@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3364" type="audio" first-edit="nothing" source-0="3336" master-source-0="3336" channels="1"/>
-    <Region name="Take13_Audio02-1.3" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a55487701920" length="a102194400@a776953800" sync-position="a55487701920" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="2" tags="" contents="0" rgroup="1200" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3398" type="audio" first-edit="nothing" source-0="3336" master-source-0="3336" channels="1"/>
+    <Region name="Take17_Audio02-1" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27977040000@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12276" type="audio" first-edit="nothing" source-0="12225" master-source-0="12225" channels="1"/>
+    <Region name="Take19_Audio01-1" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a55601938560@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12452" type="audio" first-edit="nothing" source-0="12393" master-source-0="12393" channels="1"/>
+    <Region name="Take19_Audio01-1.1" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="5" tags="" contents="0" rgroup="2160" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12460" type="audio" first-edit="nothing" source-0="12393" master-source-0="12393" channels="1"/>
+    <Region name="08 - 夕焼け小焼け%L" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a0" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12819" type="audio" first-edit="nothing" source-0="401" master-source-0="401" channels="1"/>
+    <Region name="08 - 夕焼け小焼け%R" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a0" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12827" type="audio" first-edit="nothing" source-0="403" master-source-0="403" channels="1"/>
   </Regions>
   <Selection/>
   <Locations>
@@ -219,7 +219,7 @@
       <Processor id="104" name="meter-Master" active="1" user-latency="0" use-user-latency="0" type="meter"/>
       <Slavable/>
     </Route>
-    <Route version="7003" id="172" name="Audio01" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak" audio-playlist="234" alignment-choice="Automatic" mode="Normal">
+    <Route version="7003" id="172" name="Audio01" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterOutput" disk-io-point="DiskIOPreFader" meter-type="MeterPeak" audio-playlist="234" alignment-choice="Automatic" mode="Normal">
       <PresentationInfo order="1" flags="AudioTrack,OrderSet,TriggerTrack" color="1119693823"/>
       <Controllable name="solo" id="197" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
       <Controllable name="solo-iso" id="203" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
@@ -227,6 +227,7 @@
       <IO name="Audio01" id="217" direction="Input" default-type="audio">
         <Port name="Audio01/audio_in 1" type="audio" direction="Input">
           <ExtConnection for="JACK"/>
+          <ExtConnection for="JACK" other="AG06/AG03 アナログステレオ:capture_FR"/>
         </Port>
       </IO>
       <IO name="Audio01" id="218" direction="Output" default-type="audio">
@@ -395,16 +396,16 @@
         </Automation>
         <Controllable name="gaincontrol" id="193" flags="GainLike" value="1"/>
       </Processor>
-      <Processor id="223" name="meter-Audio" active="1" user-latency="0" use-user-latency="0" type="meter"/>
       <Processor id="224" name="Audio01" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="Audio01" type="main-outs" role="Main">
         <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
       </Processor>
+      <Processor id="223" name="meter-Audio" active="1" user-latency="0" use-user-latency="0" type="meter"/>
       <Slavable/>
       <Controllable name="monitor" id="233" flags="RealTime" value="0" monitoring=""/>
       <Controllable name="rec-safe" id="231" flags="Toggle,RealTime" value="0"/>
       <Controllable name="rec-enable" id="229" flags="Toggle,RealTime" value="0"/>
     </Route>
-    <Route version="7003" id="247" name="Audio02" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak" audio-playlist="309" alignment-choice="Automatic" mode="Normal">
+    <Route version="7003" id="247" name="Audio02" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterOutput" disk-io-point="DiskIOPreFader" meter-type="MeterPeak" audio-playlist="309" alignment-choice="Automatic" mode="Normal">
       <PresentationInfo order="2" flags="AudioTrack,OrderSet,TriggerTrack" color="3156914687"/>
       <Controllable name="solo" id="272" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
       <Controllable name="solo-iso" id="278" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
@@ -412,6 +413,7 @@
       <IO name="Audio02" id="292" direction="Input" default-type="audio">
         <Port name="Audio02/audio_in 1" type="audio" direction="Input">
           <ExtConnection for="JACK"/>
+          <ExtConnection for="JACK" other="AG06/AG03 アナログステレオ:capture_FR"/>
         </Port>
       </IO>
       <IO name="Audio02" id="293" direction="Output" default-type="audio">
@@ -580,10 +582,10 @@
         </Automation>
         <Controllable name="gaincontrol" id="268" flags="GainLike" value="1"/>
       </Processor>
-      <Processor id="298" name="meter-Audio02" active="1" user-latency="0" use-user-latency="0" type="meter"/>
       <Processor id="299" name="Audio02" active="1" user-latency="0" use-user-latency="0" own-input="1" own-output="0" output="Audio02" type="main-outs" role="Main">
         <PannerShell bypassed="0" user-panner="" linked-to-route="1"/>
       </Processor>
+      <Processor id="298" name="meter-Audio02" active="1" user-latency="0" use-user-latency="0" type="meter"/>
       <Slavable/>
       <Controllable name="monitor" id="308" flags="RealTime" value="0" monitoring=""/>
       <Controllable name="rec-safe" id="306" flags="Toggle,RealTime" value="0"/>
@@ -592,16 +594,14 @@
     <Route version="7003" id="320" name="Bansou" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak" audio-playlist="382" alignment-choice="Automatic" mode="Normal">
       <PresentationInfo order="3" flags="AudioTrack,OrderSet,TriggerTrack" color="2148865535"/>
       <Controllable name="solo" id="345" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
-      <Controllable name="solo-iso" id="351" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-iso" id="351" flags="Toggle,RealTime" value="1" solo-isolated="1"/>
       <Controllable name="solo-safe" id="353" flags="Toggle" value="0" solo-safe="0"/>
       <IO name="Bansou" id="365" direction="Input" default-type="audio">
         <Port name="Bansou/audio_in 1" type="audio" direction="Input">
           <ExtConnection for="JACK"/>
-          <ExtConnection for="JACK" other="Built-in Audio アナログステレオ:capture_FL"/>
         </Port>
         <Port name="Bansou/audio_in 2" type="audio" direction="Input">
           <ExtConnection for="JACK"/>
-          <ExtConnection for="JACK" other="Built-in Audio アナログステレオ:capture_FR"/>
         </Port>
       </IO>
       <IO name="Bansou" id="366" direction="Output" default-type="audio">
@@ -686,7 +686,7 @@
     <Route version="7003" id="4950" name="Bus" default-type="audio" strict-io="1" active="1" denormal-protection="0" meter-point="MeterPostFader" disk-io-point="DiskIOPreFader" meter-type="MeterPeak">
       <PresentationInfo order="4" flags="AudioBus,OrderSet" color="4289374975"/>
       <Controllable name="solo" id="4958" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
-      <Controllable name="solo-iso" id="4964" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
+      <Controllable name="solo-iso" id="4964" flags="Toggle,RealTime" value="1" solo-isolated="1"/>
       <Controllable name="solo-safe" id="4966" flags="Toggle" value="0" solo-safe="0"/>
       <IO name="Bus" id="4978" direction="Input" default-type="audio">
         <Port name="Bus/audio_in 1" type="audio" direction="Input">
@@ -787,10 +787,10 @@
   </Routes>
   <Playlists>
     <Playlist id="234" name="Audio01" type="audio" orig-track-id="172" pgroup-id="2025-11-29 15.14.01" shared-with-ids="" frozen="0" combine-ops="0">
-      <Region name="Take12_Audio01-1.1" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="1088" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3255" type="audio" first-edit="nothing" source-0="3106" master-source-0="3106" channels="1">
+      <Region name="Take19_Audio01-1.2" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a27743850960" length="a27743850960@a776953800" sync-position="a27743850960" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="2176" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12473" type="audio" first-edit="nothing" source-0="12393" master-source-0="12393" channels="1">
         <Envelope default="yes"/>
         <FadeIn>
-          <AutomationList automation-id="fadein" id="3256" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadein" id="12474" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1.0000000116860974e-07
 a5880 0.047581917240722742
 a17640 0.095056046128510166
@@ -828,7 +828,7 @@ a376320 1
           </AutomationList>
         </FadeIn>
         <InverseFadeIn>
-          <AutomationList automation-id="fadein" id="3257" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadein" id="12475" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1
 a23520 0.99547193120317901
 a35280 0.98982144793751214
@@ -866,7 +866,7 @@ a376320 1.0000000116860974e-07
           </AutomationList>
         </InverseFadeIn>
         <FadeOut>
-          <AutomationList automation-id="fadeout" id="3258" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadeout" id="12476" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1
 a5880 0.99886733911550885
 a17640 0.99547192230339399
@@ -904,317 +904,7 @@ a376320 1.0000000116860974e-07
           </AutomationList>
         </FadeOut>
         <InverseFadeOut>
-          <AutomationList automation-id="fadeout" id="3259" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1.0000000116860974e-07
-a23520 0.095055952925701945
-a35280 0.1423147961488434
-a47040 0.18925124993221634
-a58800 0.2357588969086416
-a70560 0.28173247517396005
-a82320 0.32706792846270311
-a94080 0.37166246619609478
-a105840 0.41541498203247024
-a117600 0.45822645111753457
-a129360 0.49999997297228316
-a141120 0.54064083177629574
-a152880 0.5800568864602571
-a164640 0.61815892823618979
-a176400 0.65486071464754436
-a188160 0.69007902790898956
-a194040 0.72373402244207363
-a205800 0.75574956041960206
-a217560 0.78605308246601313
-a229320 0.81457594135313838
-a241080 0.84125352362782713
-a252840 0.86602539598220885
-a264600 0.88883544215458044
-a276360 0.90963199005079642
-a288120 0.92836792879818764
-a299880 0.94500081546684744
-a311640 0.9594929712165241
-a323400 0.97181156665131863
-a335160 0.98192869618882905
-a346920 0.98982144127527472
-a358680 0.99547192230339399
-a370440 0.99886733911550885
-a376320 1
-</events>
-          </AutomationList>
-        </InverseFadeOut>
-      </Region>
-      <Region name="Take12_Audio01-1.2" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a27743850960" length="a27743850960@a776953800" sync-position="a27743850960" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="1" tags="" contents="0" rgroup="1104" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3268" type="audio" first-edit="nothing" source-0="3106" master-source-0="3106" channels="1">
-        <Envelope default="yes"/>
-        <FadeIn>
-          <AutomationList automation-id="fadein" id="3269" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1.0000000116860974e-07
-a5880 0.047581917240722742
-a17640 0.095056046128510166
-a29400 0.14231484248572931
-a41160 0.18925124993221623
-a52920 0.23575894240242462
-a64680 0.28173256500817656
-a76440 0.32706797270138427
-a88200 0.37166246619609461
-a99960 0.41541502461541735
-a111720 0.45822653433631649
-a123480 0.50000001351385825
-a135240 0.54064083177629574
-a147000 0.5800569245933096
-a158760 0.6181590018317934
-a170520 0.65486075002673527
-a182280 0.69007902790898956
-a188160 0.72373402244207363
-a199920 0.75574959107584527
-a211680 0.78605314034223239
-a223440 0.81457596850756187
-a235200 0.84125352362782713
-a246960 0.86602541938889765
-a258720 0.88883548505684096
-a270480 0.90963200949777623
-a282240 0.92836792879818764
-a294000 0.94500083077800312
-a305760 0.95949299759422635
-a317520 0.97181157768799009
-a329280 0.98192869618882905
-a341040 0.98982144793751214
-a352800 0.99547193120317901
-a376320 1
-</events>
-          </AutomationList>
-        </FadeIn>
-        <InverseFadeIn>
-          <AutomationList automation-id="fadein" id="3270" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1
-a23520 0.99547193120317901
-a35280 0.98982144793751214
-a47040 0.98192869618882905
-a58800 0.97181157768799009
-a70560 0.95949299759422635
-a82320 0.94500083077800312
-a94080 0.92836792879818764
-a105840 0.90963200949777623
-a117600 0.88883548505684096
-a129360 0.86602541938889765
-a141120 0.84125352362782713
-a152880 0.81457596850756187
-a164640 0.78605314034223239
-a176400 0.75574959107584527
-a188160 0.72373402244207363
-a194040 0.69007902790898956
-a205800 0.65486075002673527
-a217560 0.6181590018317934
-a229320 0.5800569245933096
-a241080 0.54064083177629574
-a252840 0.50000001351385825
-a264600 0.45822653433631649
-a276360 0.41541502461541735
-a288120 0.37166246619609461
-a299880 0.32706797270138427
-a311640 0.28173256500817656
-a323400 0.23575894240242462
-a335160 0.18925124993221623
-a346920 0.14231484248572931
-a358680 0.095056046128510166
-a370440 0.047581917240722742
-a376320 1.0000000116860974e-07
-</events>
-          </AutomationList>
-        </InverseFadeIn>
-        <FadeOut>
-          <AutomationList automation-id="fadeout" id="3271" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1
-a5880 0.99886733911550885
-a17640 0.99547192230339399
-a29400 0.98982144127527472
-a41160 0.98192869618882905
-a52920 0.97181156665131863
-a64680 0.9594929712165241
-a76440 0.94500081546684744
-a88200 0.92836792879818764
-a99960 0.90963199005079642
-a111720 0.88883544215458044
-a123480 0.86602539598220885
-a135240 0.84125352362782713
-a147000 0.81457594135313838
-a158760 0.78605308246601313
-a170520 0.75574956041960206
-a182280 0.72373402244207363
-a188160 0.69007902790898956
-a199920 0.65486071464754436
-a211680 0.61815892823618979
-a223440 0.5800568864602571
-a235200 0.54064083177629574
-a246960 0.49999997297228316
-a258720 0.45822645111753457
-a270480 0.41541498203247024
-a282240 0.37166246619609478
-a294000 0.32706792846270311
-a305760 0.28173247517396005
-a317520 0.2357588969086416
-a329280 0.18925124993221634
-a341040 0.1423147961488434
-a352800 0.095055952925701945
-a376320 1.0000000116860974e-07
-</events>
-          </AutomationList>
-        </FadeOut>
-        <InverseFadeOut>
-          <AutomationList automation-id="fadeout" id="3272" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1.0000000116860974e-07
-a23520 0.095055952925701945
-a35280 0.1423147961488434
-a47040 0.18925124993221634
-a58800 0.2357588969086416
-a70560 0.28173247517396005
-a82320 0.32706792846270311
-a94080 0.37166246619609478
-a105840 0.41541498203247024
-a117600 0.45822645111753457
-a129360 0.49999997297228316
-a141120 0.54064083177629574
-a152880 0.5800568864602571
-a164640 0.61815892823618979
-a176400 0.65486071464754436
-a188160 0.69007902790898956
-a194040 0.72373402244207363
-a205800 0.75574956041960206
-a217560 0.78605308246601313
-a229320 0.81457594135313838
-a241080 0.84125352362782713
-a252840 0.86602539598220885
-a264600 0.88883544215458044
-a276360 0.90963199005079642
-a288120 0.92836792879818764
-a299880 0.94500081546684744
-a311640 0.9594929712165241
-a323400 0.97181156665131863
-a335160 0.98192869618882905
-a346920 0.98982144127527472
-a358680 0.99547192230339399
-a370440 0.99886733911550885
-a376320 1
-</events>
-          </AutomationList>
-        </InverseFadeOut>
-      </Region>
-      <Region name="Take12_Audio01-1.3" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a55487701920" length="a27743850960@a776953800" sync-position="a55487701920" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="2" tags="" contents="0" rgroup="1120" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3281" type="audio" first-edit="nothing" source-0="3106" master-source-0="3106" channels="1">
-        <Envelope default="yes"/>
-        <FadeIn>
-          <AutomationList automation-id="fadein" id="3282" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1.0000000116860974e-07
-a5880 0.047581917240722742
-a17640 0.095056046128510166
-a29400 0.14231484248572931
-a41160 0.18925124993221623
-a52920 0.23575894240242462
-a64680 0.28173256500817656
-a76440 0.32706797270138427
-a88200 0.37166246619609461
-a99960 0.41541502461541735
-a111720 0.45822653433631649
-a123480 0.50000001351385825
-a135240 0.54064083177629574
-a147000 0.5800569245933096
-a158760 0.6181590018317934
-a170520 0.65486075002673527
-a182280 0.69007902790898956
-a188160 0.72373402244207363
-a199920 0.75574959107584527
-a211680 0.78605314034223239
-a223440 0.81457596850756187
-a235200 0.84125352362782713
-a246960 0.86602541938889765
-a258720 0.88883548505684096
-a270480 0.90963200949777623
-a282240 0.92836792879818764
-a294000 0.94500083077800312
-a305760 0.95949299759422635
-a317520 0.97181157768799009
-a329280 0.98192869618882905
-a341040 0.98982144793751214
-a352800 0.99547193120317901
-a376320 1
-</events>
-          </AutomationList>
-        </FadeIn>
-        <InverseFadeIn>
-          <AutomationList automation-id="fadein" id="3283" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1
-a23520 0.99547193120317901
-a35280 0.98982144793751214
-a47040 0.98192869618882905
-a58800 0.97181157768799009
-a70560 0.95949299759422635
-a82320 0.94500083077800312
-a94080 0.92836792879818764
-a105840 0.90963200949777623
-a117600 0.88883548505684096
-a129360 0.86602541938889765
-a141120 0.84125352362782713
-a152880 0.81457596850756187
-a164640 0.78605314034223239
-a176400 0.75574959107584527
-a188160 0.72373402244207363
-a194040 0.69007902790898956
-a205800 0.65486075002673527
-a217560 0.6181590018317934
-a229320 0.5800569245933096
-a241080 0.54064083177629574
-a252840 0.50000001351385825
-a264600 0.45822653433631649
-a276360 0.41541502461541735
-a288120 0.37166246619609461
-a299880 0.32706797270138427
-a311640 0.28173256500817656
-a323400 0.23575894240242462
-a335160 0.18925124993221623
-a346920 0.14231484248572931
-a358680 0.095056046128510166
-a370440 0.047581917240722742
-a376320 1.0000000116860974e-07
-</events>
-          </AutomationList>
-        </InverseFadeIn>
-        <FadeOut>
-          <AutomationList automation-id="fadeout" id="3284" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1
-a5880 0.99886733911550885
-a17640 0.99547192230339399
-a29400 0.98982144127527472
-a41160 0.98192869618882905
-a52920 0.97181156665131863
-a64680 0.9594929712165241
-a76440 0.94500081546684744
-a88200 0.92836792879818764
-a99960 0.90963199005079642
-a111720 0.88883544215458044
-a123480 0.86602539598220885
-a135240 0.84125352362782713
-a147000 0.81457594135313838
-a158760 0.78605308246601313
-a170520 0.75574956041960206
-a182280 0.72373402244207363
-a188160 0.69007902790898956
-a199920 0.65486071464754436
-a211680 0.61815892823618979
-a223440 0.5800568864602571
-a235200 0.54064083177629574
-a246960 0.49999997297228316
-a258720 0.45822645111753457
-a270480 0.41541498203247024
-a282240 0.37166246619609478
-a294000 0.32706792846270311
-a305760 0.28173247517396005
-a317520 0.2357588969086416
-a329280 0.18925124993221634
-a341040 0.1423147961488434
-a352800 0.095055952925701945
-a376320 1.0000000116860974e-07
-</events>
-          </AutomationList>
-        </FadeOut>
-        <InverseFadeOut>
-          <AutomationList automation-id="fadeout" id="3285" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadeout" id="12477" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1.0000000116860974e-07
 a23520 0.095055952925701945
 a35280 0.1423147961488434
@@ -1254,10 +944,10 @@ a376320 1
       </Region>
     </Playlist>
     <Playlist id="309" name="Audio02.1" type="audio" orig-track-id="247" pgroup-id="2025-11-29 15.22.57" shared-with-ids="" frozen="0" combine-ops="0">
-      <Region name="Take13_Audio02-1.1" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="1168" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3372" type="audio" first-edit="nothing" source-0="3336" master-source-0="3336" channels="1">
+      <Region name="Take17_Audio02-1.1" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a776953800" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="2337" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12284" type="audio" first-edit="nothing" source-0="12225" master-source-0="12225" channels="1">
         <Envelope default="yes"/>
         <FadeIn>
-          <AutomationList automation-id="fadein" id="3373" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadein" id="12285" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1.0000000116860974e-07
 a5880 0.047581917240722742
 a17640 0.095056046128510166
@@ -1295,7 +985,7 @@ a376320 1
           </AutomationList>
         </FadeIn>
         <InverseFadeIn>
-          <AutomationList automation-id="fadein" id="3374" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadein" id="12286" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1
 a23520 0.99547193120317901
 a35280 0.98982144793751214
@@ -1333,7 +1023,7 @@ a376320 1.0000000116860974e-07
           </AutomationList>
         </InverseFadeIn>
         <FadeOut>
-          <AutomationList automation-id="fadeout" id="3375" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadeout" id="12287" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1
 a5880 0.99886733911550885
 a17640 0.99547192230339399
@@ -1371,162 +1061,7 @@ a376320 1.0000000116860974e-07
           </AutomationList>
         </FadeOut>
         <InverseFadeOut>
-          <AutomationList automation-id="fadeout" id="3376" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1.0000000116860974e-07
-a23520 0.095055952925701945
-a35280 0.1423147961488434
-a47040 0.18925124993221634
-a58800 0.2357588969086416
-a70560 0.28173247517396005
-a82320 0.32706792846270311
-a94080 0.37166246619609478
-a105840 0.41541498203247024
-a117600 0.45822645111753457
-a129360 0.49999997297228316
-a141120 0.54064083177629574
-a152880 0.5800568864602571
-a164640 0.61815892823618979
-a176400 0.65486071464754436
-a188160 0.69007902790898956
-a194040 0.72373402244207363
-a205800 0.75574956041960206
-a217560 0.78605308246601313
-a229320 0.81457594135313838
-a241080 0.84125352362782713
-a252840 0.86602539598220885
-a264600 0.88883544215458044
-a276360 0.90963199005079642
-a288120 0.92836792879818764
-a299880 0.94500081546684744
-a311640 0.9594929712165241
-a323400 0.97181156665131863
-a335160 0.98192869618882905
-a346920 0.98982144127527472
-a358680 0.99547192230339399
-a370440 0.99886733911550885
-a376320 1
-</events>
-          </AutomationList>
-        </InverseFadeOut>
-      </Region>
-      <Region name="Take13_Audio02-1.2" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a27743850960" length="a27743850960@a776953800" sync-position="a27743850960" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="1" tags="" contents="0" rgroup="1184" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="3385" type="audio" first-edit="nothing" source-0="3336" master-source-0="3336" channels="1">
-        <Envelope default="yes"/>
-        <FadeIn>
-          <AutomationList automation-id="fadein" id="3386" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1.0000000116860974e-07
-a5880 0.047581917240722742
-a17640 0.095056046128510166
-a29400 0.14231484248572931
-a41160 0.18925124993221623
-a52920 0.23575894240242462
-a64680 0.28173256500817656
-a76440 0.32706797270138427
-a88200 0.37166246619609461
-a99960 0.41541502461541735
-a111720 0.45822653433631649
-a123480 0.50000001351385825
-a135240 0.54064083177629574
-a147000 0.5800569245933096
-a158760 0.6181590018317934
-a170520 0.65486075002673527
-a182280 0.69007902790898956
-a188160 0.72373402244207363
-a199920 0.75574959107584527
-a211680 0.78605314034223239
-a223440 0.81457596850756187
-a235200 0.84125352362782713
-a246960 0.86602541938889765
-a258720 0.88883548505684096
-a270480 0.90963200949777623
-a282240 0.92836792879818764
-a294000 0.94500083077800312
-a305760 0.95949299759422635
-a317520 0.97181157768799009
-a329280 0.98192869618882905
-a341040 0.98982144793751214
-a352800 0.99547193120317901
-a376320 1
-</events>
-          </AutomationList>
-        </FadeIn>
-        <InverseFadeIn>
-          <AutomationList automation-id="fadein" id="3387" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1
-a23520 0.99547193120317901
-a35280 0.98982144793751214
-a47040 0.98192869618882905
-a58800 0.97181157768799009
-a70560 0.95949299759422635
-a82320 0.94500083077800312
-a94080 0.92836792879818764
-a105840 0.90963200949777623
-a117600 0.88883548505684096
-a129360 0.86602541938889765
-a141120 0.84125352362782713
-a152880 0.81457596850756187
-a164640 0.78605314034223239
-a176400 0.75574959107584527
-a188160 0.72373402244207363
-a194040 0.69007902790898956
-a205800 0.65486075002673527
-a217560 0.6181590018317934
-a229320 0.5800569245933096
-a241080 0.54064083177629574
-a252840 0.50000001351385825
-a264600 0.45822653433631649
-a276360 0.41541502461541735
-a288120 0.37166246619609461
-a299880 0.32706797270138427
-a311640 0.28173256500817656
-a323400 0.23575894240242462
-a335160 0.18925124993221623
-a346920 0.14231484248572931
-a358680 0.095056046128510166
-a370440 0.047581917240722742
-a376320 1.0000000116860974e-07
-</events>
-          </AutomationList>
-        </InverseFadeIn>
-        <FadeOut>
-          <AutomationList automation-id="fadeout" id="3388" interpolation-style="Curved" time-domain="AudioTime" state="Off">
-            <events>a0 1
-a5880 0.99886733911550885
-a17640 0.99547192230339399
-a29400 0.98982144127527472
-a41160 0.98192869618882905
-a52920 0.97181156665131863
-a64680 0.9594929712165241
-a76440 0.94500081546684744
-a88200 0.92836792879818764
-a99960 0.90963199005079642
-a111720 0.88883544215458044
-a123480 0.86602539598220885
-a135240 0.84125352362782713
-a147000 0.81457594135313838
-a158760 0.78605308246601313
-a170520 0.75574956041960206
-a182280 0.72373402244207363
-a188160 0.69007902790898956
-a199920 0.65486071464754436
-a211680 0.61815892823618979
-a223440 0.5800568864602571
-a235200 0.54064083177629574
-a246960 0.49999997297228316
-a258720 0.45822645111753457
-a270480 0.41541498203247024
-a282240 0.37166246619609478
-a294000 0.32706792846270311
-a305760 0.28173247517396005
-a317520 0.2357588969086416
-a329280 0.18925124993221634
-a341040 0.1423147961488434
-a352800 0.095055952925701945
-a376320 1.0000000116860974e-07
-</events>
-          </AutomationList>
-        </FadeOut>
-        <InverseFadeOut>
-          <AutomationList automation-id="fadeout" id="3389" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+          <AutomationList automation-id="fadeout" id="12288" interpolation-style="Curved" time-domain="AudioTime" state="Off">
             <events>a0 1.0000000116860974e-07
 a23520 0.095055952925701945
 a35280 0.1423147961488434
@@ -1810,20 +1345,20 @@ a376320 1
       <Window name="RPM-247" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="RPM-320" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="RPM-4950" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
-      <Window name="P-4950-4995" visible="0" x-off="770" y-off="352" x-size="457" y-size="217" custom-ui="1"/>
-      <Window name="PM-4950-4995" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
+      <Window name="P-71-6586" visible="0" x-off="515" y-off="234" x-size="967" y-size="453" custom-ui="1"/>
+      <Window name="PM-71-6586" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-172-2764" visible="0" x-off="437" y-off="0" x-size="967" y-size="453" custom-ui="1"/>
       <Window name="P-172-3115" visible="0" x-off="437" y-off="0" x-size="967" y-size="453" custom-ui="1"/>
       <Window name="PM-172-2764" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="PM-172-3115" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-247-2681" visible="0" x-off="437" y-off="0" x-size="967" y-size="453" custom-ui="1"/>
-      <Window name="PM-247-2681" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-247-6547" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" custom-ui="1"/>
+      <Window name="PM-247-2681" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="PM-247-6547" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
-      <Window name="P-71-6586" visible="0" x-off="515" y-off="234" x-size="967" y-size="453" custom-ui="1"/>
-      <Window name="PM-71-6586" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
+      <Window name="P-4950-4995" visible="0" x-off="770" y-off="352" x-size="457" y-size="217" custom-ui="1"/>
+      <Window name="PM-4950-4995" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <GUIObjectState>
-        <Object id="rtav 71" height="64"/>
+        <Object id="rtav 71" height="139"/>
         <Object id="automation 75" height="64" visible="0"/>
         <Object id="automation 77" height="64" visible="0"/>
         <Object id="automation 71 12/0/0" height="64" visible="0"/>
@@ -1844,7 +1379,7 @@ a376320 1
             <Object id="InlineDisplay" visible="1"/>
           </Object>
         </Object>
-        <Object id="rtav 172" height="64"/>
+        <Object id="rtav 172" height="139"/>
         <Object id="automation 193" height="64" visible="0"/>
         <Object id="automation 195" height="64" visible="0"/>
         <Object id="automation 172 12/0/0" height="64" visible="0"/>
@@ -1887,7 +1422,7 @@ a376320 1
             <Object id="InlineDisplay" visible="1"/>
           </Object>
         </Object>
-        <Object id="rtav 247" height="64"/>
+        <Object id="rtav 247" height="139"/>
         <Object id="automation 268" height="64" visible="0"/>
         <Object id="automation 270" height="64" visible="0"/>
         <Object id="automation 247 12/0/0" height="64" visible="0"/>
@@ -1919,7 +1454,7 @@ a376320 1
             <Object id="InlineDisplay" visible="1"/>
           </Object>
         </Object>
-        <Object id="rtav 320" height="64"/>
+        <Object id="rtav 320" height="141"/>
         <Object id="automation 341" height="64" visible="0"/>
         <Object id="automation 343" height="64" visible="0"/>
         <Object id="automation 320 12/0/0" height="64" visible="0"/>
@@ -1945,7 +1480,7 @@ a376320 1
             <Object id="InlineDisplay" visible="1"/>
           </Object>
         </Object>
-        <Object id="rtav 4950" height="64"/>
+        <Object id="rtav 4950" height="139"/>
         <Object id="automation 4954" height="64" visible="0"/>
         <Object id="automation 4956" height="64" visible="0"/>
         <Object id="automation 4950 12/0/0" height="64" visible="0"/>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UndoHistory>
+  <UndoTransaction tv-sec="1766982040" tv-usec="243204" name="group regions">
+    <StatefulDiffCommand obj-id="12284" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <rgroup from="1968" to="2337"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="3024" left-frame="0" y-origin="0">
+        <Selection>
+          <Regions>
+            <Region id="12284"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="3024" left-frame="0" y-origin="0">
+        <Selection>
+          <Regions>
+            <Region id="12284"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+</UndoHistory>
