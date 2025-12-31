@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Session version="7003" name="20251129A_YuuyakeKoyake" sample-rate="48000" session-range-is-free="0" id-counter="15267" rg-counter="164" name-counter="1" event-counter="0" vca-counter="1">
+<Session version="7003" name="20251129A_YuuyakeKoyake" sample-rate="48000" session-range-is-free="0" id-counter="15953" rg-counter="165" name-counter="2" event-counter="0" vca-counter="1">
   <ProgramVersion created-with="Ardour 8.12" modified-with="Ardour 8.12"/>
   <MIDIPorts>
     <Port name="Cue Control in" type="midi" direction="Input"/>
@@ -85,7 +85,9 @@
     <Region name="08 - 夕焼け小焼け%L" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a0" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12819" type="audio" first-edit="nothing" source-0="401" master-source-0="401" channels="1"/>
     <Region name="08 - 夕焼け小焼け%R" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a27743850960@a0" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" fade-before-fx="0" scale-amplitude="1" id="12827" type="audio" first-edit="nothing" source-0="403" master-source-0="403" channels="1"/>
   </Regions>
-  <Selection/>
+  <Selection>
+    <StripableAutomationControl stripable="172" control="0" order="0"/>
+  </Selection>
   <Locations>
     <Location id="432" name="session" start="a776953800" end="a28520804760" flags="IsSessionRange" locked="0" timestamp="1764395936" cue="0"/>
     <Location id="3215" name="ループ" start="a776953800" end="a28520804760" flags="IsAutoLoop" locked="0" timestamp="1765670074" cue="0"/>
@@ -93,7 +95,7 @@
   <Bundles/>
   <VCAManager/>
   <Routes>
-    <Route version="7003" id="71" name="Master" default-type="audio" strict-io="1" volume-applies-to-output="1" active="1" denormal-protection="0" meter-point="MeterOutput" disk-io-point="DiskIOPreFader" meter-type="MeterK14">
+    <Route version="7003" id="71" name="Master" default-type="audio" strict-io="1" volume-applies-to-output="1" active="1" denormal-protection="0" meter-point="MeterOutput" disk-io-point="DiskIOPreFader" meter-type="MeterK14" processor-after-last-custom-meter="105">
       <PresentationInfo order="0" flags="MasterOut,OrderSet" color="2855877119"/>
       <Controllable name="solo" id="79" flags="Toggle,RealTime" value="0" self-solo="0" soloed-by-upstream="0" soloed-by-downstream="0"/>
       <Controllable name="solo-iso" id="85" flags="Toggle,RealTime" value="0" solo-isolated="0"/>
@@ -193,7 +195,7 @@
           <Port symbol="rel" value="80"/>
           <Port symbol="kn" value="0"/>
           <Port symbol="rat" value="4"/>
-          <Port symbol="thr" value="-9.5876274108886719"/>
+          <Port symbol="thr" value="0"/>
           <Port symbol="mak" value="0"/>
           <Port symbol="sidech" value="0"/>
           <Port symbol="enable" value="1"/>
@@ -202,7 +204,7 @@
         <Controllable name="Release" id="6570" flags="" value="80" parameter="1" symbol="rel"/>
         <Controllable name="Knee" id="6571" flags="" value="0" parameter="2" symbol="kn"/>
         <Controllable name="Ratio" id="6572" flags="" value="4" parameter="3" symbol="rat"/>
-        <Controllable name="Threshold" id="6573" flags="" value="-9.5876274108886719" parameter="4" symbol="thr"/>
+        <Controllable name="Threshold" id="6573" flags="" value="0" parameter="4" symbol="thr"/>
         <Controllable name="Makeup" id="6574" flags="" value="0" parameter="5" symbol="mak"/>
         <Controllable name="Sidechain" id="6575" flags="Toggle" value="0" parameter="9" symbol="sidech"/>
         <Controllable name="Enable" id="6576" flags="Toggle" value="1" parameter="10" symbol="enable"/>
@@ -1345,14 +1347,14 @@ a376320 1
       <Window name="RPM-247" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="RPM-320" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="RPM-4950" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
-      <Window name="P-71-6586" visible="0" x-off="515" y-off="234" x-size="967" y-size="453" custom-ui="1"/>
+      <Window name="P-71-6586" visible="0" x-off="515" y-off="234" x-size="967" y-size="733" custom-ui="1"/>
       <Window name="PM-71-6586" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-172-2764" visible="0" x-off="437" y-off="0" x-size="967" y-size="453" custom-ui="1"/>
       <Window name="P-172-3115" visible="0" x-off="437" y-off="0" x-size="967" y-size="453" custom-ui="1"/>
       <Window name="PM-172-2764" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="PM-172-3115" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-247-2681" visible="0" x-off="437" y-off="0" x-size="967" y-size="453" custom-ui="1"/>
-      <Window name="P-247-6547" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" custom-ui="1"/>
+      <Window name="P-247-6547" visible="0" x-off="0" y-off="0" x-size="967" y-size="453" custom-ui="1"/>
       <Window name="PM-247-2681" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="PM-247-6547" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-4950-4995" visible="0" x-off="770" y-off="352" x-size="457" y-size="217" custom-ui="1"/>
@@ -1378,6 +1380,7 @@ a376320 1
             <Object id="control 6576" visible="0"/>
             <Object id="InlineDisplay" visible="1"/>
           </Object>
+          <Object id="processor 104"/>
         </Object>
         <Object id="rtav 172" height="139"/>
         <Object id="automation 193" height="64" visible="0"/>
